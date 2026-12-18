@@ -12,12 +12,16 @@
   <img src="https://img.shields.io/badge/Models-Coming%20soon-6E7781?style=flat-square" alt="Models: Coming soon">
 </p>
 
+<p><img src="assets/divider.svg" alt="" width="100%" height="3"></p>
+
 <p>
   <a href="#-overview">Overview</a> &nbsp;•&nbsp;
   <a href="#-getting-started">Getting&nbsp;Started</a> &nbsp;•&nbsp;
   <a href="#-repository-structure">Repository&nbsp;Structure</a> &nbsp;•&nbsp;
   <a href="#-acknowledgements">Acknowledgements</a>
 </p>
+
+<p><img src="assets/divider.svg" alt="" width="100%" height="3"></p>
 
 </div>
 
